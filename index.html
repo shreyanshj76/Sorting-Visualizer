@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sorting Algorithm Visualizer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sorting Visualizer</h1>
+        <p>Understand sorting algorithms through visualization.</p>
+    </header>
+
+    <!-- Main Application -->
+    <main>
+
+        <!-- Control Panel -->
+        <section class="controls">
+
+            <div class="control-group">
+                <label for="algorithm">Select Algorithm</label>
+
+                <select id="algorithm">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                    <option value="merge">Merge Sort</option>
+                    <option value="quick">Quick Sort</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="array-size">Array Size</label>
+                <input type="range" id="array-size"
+                       min="10" max="100" value="30">
+            </div>
+
+            <div class="control-group">
+                <label for="speed">Animation Speed</label>
+                <input
+                    type="range"
+                    id="speed"
+                    min="1"
+                    max="100"
+                    value="50"
+                >
+            </div>
+
+            <button id="generate-btn">
+                Generate New Array
+            </button>
+
+            <button id="sort-btn">
+                Start Sorting
+            </button>
+
+        </section>
+
+        <!-- Visualization Area -->
+        <section class="visualization">
+
+            <div id="array-container">
+                <!-- Sorting bars will be generated here -->
+            </div>
+
+        </section>
+
+        <section class="statistics">
+            <h2>Sorting Statistics</h2>
+            
+            <div class="stats-container">
+                <div class="stat-box">
+                    <h3>Comparisons</h3>
+                    <p id="comparisons">0</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Swaps</h3>
+                    <p id="swaps">0</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Time Taken</h3>
+                    <p id="time-taken">0 ms</p>
+                </div>
+            </div>
+
+            <p id="sorting-status">Ready to sort</p>
+        </section>
+
+        <!-- Algorithm Information -->
+        <section class="algorithm-info">
+
+            <h2 id="algorithm-name">Bubble Sort</h2>
+
+            <p id="algorithm-description">
+                A simple sorting algorithm that repeatedly compares
+                adjacent elements and swaps them if they are in the wrong order.
+            </p>
+
+            <div class="complexity-info">
+                <p>Best Case: <span id="best-case">O(n)</span></p>
+                <p>Average Case: <span id="average-case">O(n²)</span></p>
+                <p>Worst Case: <span id="worst-case">O(n²)</span></p>
+                <p>Space Complexity: <span id="space-complexity">O(1)</span></p>
+                <p>Stable: <span id="stability">Yes</span></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/algorithms.js"></script>
+    <script src="js/visualizer.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
